@@ -1,0 +1,14 @@
+[flavor]
+dark = "tokyonight-moon"
+
+[mgr]
+cwd = { fg = "#82aaff" }
+
+[status]
+overall = { bg = "reset" }
+
+[tabs]
+inactive = { fg = "#828bb8", bg = "reset" }
+
+[which]
+mask = { bg = "reset" }

@@ -1,0 +1,75 @@
+configuration {
+    modi: "drun,run,window";
+    show-icons: true;
+    font: "JetBrainsMono Nerd Font 12";
+    display-drun: "Apps";
+}
+
+@theme "/dev/null"
+
+* {
+    /* #222436 with ~80% opacity (CC in hex) */
+    bg:          #222436CC;
+    bg-alt:      #1e2030CC;
+    selected:    #2f334dE6;
+    fg:          #c8d3f5;
+    fg-dim:      #828bb8;
+    border-col:  #82aaff;
+
+    background-color: transparent;
+    text-color:       @fg;
+}
+
+window {
+    transparency:     "real";
+    background-color: @bg;
+    border:           2px;
+    border-color:     @border-col;
+    border-radius:    10px;
+    width:            550px;
+    padding:          16px;
+}
+
+mainbox {
+    spacing: 12px;
+}
+
+inputbar {
+    background-color: @bg-alt;
+    border-radius:    6px;
+    padding:          10px;
+    children:         [ prompt, entry ];
+}
+
+prompt {
+    text-color: @border-col;
+    padding:    0 10px 0 0;
+}
+
+entry {
+    placeholder:       "Search...";
+    placeholder-color: @fg-dim;
+}
+
+listview {
+    lines:   8;
+    columns: 1;
+    spacing: 4px;
+}
+
+element {
+    padding:       8px;
+    border-radius: 6px;
+}
+
+element selected.normal {
+    background-color: @selected;
+    text-color:       @border-col;
+}
+
+element-icon {
+    size:    22px;
+    padding: 0 10px 0 0;
+}
+
+

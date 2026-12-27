@@ -1,0 +1,47 @@
+# wallpaper
+image=~/.config/wallpaper/hollow.jpg
+scaling=fill
+color=1a1b26
+
+# Behavior
+ignore-empty-password
+show-failed-attempts
+indicator-caps-lock
+
+# Ring Geometry and Font
+indicator-radius=95
+indicator-thickness=6
+font=JetBrainsMono Nerd Font
+
+# Tokyo Night Idle State
+inside-color=16161ecc
+ring-color=7aa2f7
+text-color=c0caf5
+
+# Typing and Backspace Highlights
+key-hl-color=9ece6a
+bs-hl-color=f7768e
+caps-lock-key-hl-color=e0af68
+caps-lock-bs-hl-color=f7768e
+
+# Verifying, Clear and Wrong Password States
+inside-ver-color=16161ecc
+ring-ver-color=7dcfff
+text-ver-color=7dcfff
+
+inside-clear-color=16161ecc
+ring-clear-color=e0af68
+text-clear-color=e0af68
+
+inside-wrong-color=16161ecc
+ring-wrong-color=f7768e
+text-wrong-color=f7768e
+
+# Remove all white separator/border lines
+line-color=00000000
+line-clear-color=00000000
+line-caps-lock-color=00000000
+line-ver-color=00000000
+line-wrong-color=00000000
+separator-color=00000000
+
